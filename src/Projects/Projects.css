@@ -161,6 +161,10 @@
 }
 
 @media (min-width: 861px) {
+	.projects-cards {
+		grid-template-columns: repeat(3, 1fr);
+	}
+
 	/* The first project is a full-width feature */
 	.projects-cards .project:first-child {
 		grid-column: 1 / -1;

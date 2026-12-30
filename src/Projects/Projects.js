@@ -13,7 +13,17 @@ import VrionidesHome from "./Sreenshots/Vrionides_home.png";
 
 import LeaderboardsWebHome from "./Sreenshots/LeaderboardsWeb_home.png";
 
+import UnpullHome from "./Sreenshots/Unpull_home.png";
+
 const projects = [
+	{
+		title: "Unpull",
+		screenshot: UnpullHome,
+		description:
+			"Web app for cutting down on habits you want less of and making time for the ones you want more of. It tracks progress day by day, has a timer with a drawing canvas for waiting out an urge, works offline and syncs between phone and PC.",
+		techStack: ["React.js", "TypeScript", "Node.js", "SQLite", "Railway"],
+		link: "https://unpull.vrionides.com",
+	},
 	{
 		title: "Leaderboards",
 		screenshot: LeaderboardsWebHome,
